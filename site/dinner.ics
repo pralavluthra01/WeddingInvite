@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Preetika and Pralav//Engagement Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dinner-20270124-preetika-pralav@webinvite.local
+DTSTAMP:20261224T224700Z
+DTSTART:20270124T163000Z
+SUMMARY:Dinner · Preetika & Pralav
+LOCATION:Hotel KC Cross Road\, Sector 10\, Panchkula\, Haryana 134119
+DESCRIPTION:Dinner following the engagement of Preetika Chhabra and Pralav Luthra.
+URL:https://maps.app.goo.gl/vQKJ3vbK1X61KgNH6
+END:VEVENT
+END:VCALENDAR

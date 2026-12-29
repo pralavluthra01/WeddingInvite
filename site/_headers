@@ -1,0 +1,13 @@
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/assets/*
+  Cache-Control: public, max-age=604800
+
+/photos/*
+  Cache-Control: public, max-age=604800
+
+/ramayana-mangal-rang.mp3
+  Cache-Control: public, max-age=604800
