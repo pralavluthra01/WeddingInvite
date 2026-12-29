@@ -238,41 +238,6 @@ if (Number.isFinite(start)) {
   countdown.hidden = false;
 }
 
-const rsvp = document.querySelector('.rsvp-form');
-const attendingDetails = document.querySelector('#attending-details');
-const guestCount = document.querySelector('#guest-count');
-const eventBoxes = Array.from(rsvp.querySelectorAll('input[name="events[]"]'));
-eventBoxes.forEach(box => { box.defaultChecked = true; });
-const stepButtons = Array.from(rsvp.querySelectorAll('.step'));
-stepButtons.forEach(button => {
-  button.hidden = false;
-  button.addEventListener('click', () => {
-    guestCount.value = Math.max(1, (Number(guestCount.value) || 1) + Number(button.dataset.step));
-  });
-});
-
-function updateAttendance() {
-  const choice = rsvp.elements.attendance.value;
-  const attending = choice === 'Accepts';
-  const declined = choice === 'Declines';
-  // Guest count and events stay visible until the guest declines.
-  attendingDetails.hidden = declined;
-  guestCount.required = attending;
-  if (!declined && !guestCount.value) guestCount.value = '1';
-  guestCount.disabled = declined;
-  stepButtons.forEach(button => { button.disabled = declined; });
-  // Disabled boxes are not submitted, so a decline sends no event list.
-  eventBoxes.forEach(box => { box.disabled = declined; });
-  const none = !eventBoxes.some(box => box.checked);
-  eventBoxes[0].setCustomValidity(attending && none ? 'Choose at least one event.' : '');
-}
-
-rsvp.addEventListener('change', event => {
-  if (event.target.name === 'attendance' || event.target.name === 'events[]') updateAttendance();
-});
-window.addEventListener('pageshow', updateAttendance);
-updateAttendance();
-
 const photoDialog = document.querySelector('#photo-dialog');
 
 if (typeof photoDialog.showModal === 'function') {
