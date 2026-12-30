@@ -240,7 +240,7 @@ if (Number.isFinite(start)) {
 
 const photoDialog = document.querySelector('#photo-dialog');
 
-if (typeof photoDialog.showModal === 'function') {
+if (photoDialog && typeof photoDialog.showModal === 'function') {
   const photoStrip = document.querySelector('#photo-strip');
   const photoLinks = Array.from(photoStrip.querySelectorAll('a'));
   const photo = new Image();

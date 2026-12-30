@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Pralav and Preetika//Engagement Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:ring-ceremony-20270124-preetika-pralav@webinvite.local
+DTSTAMP:20261229T180306Z
+SEQUENCE:1
+DTSTART:20270124T140000Z
+SUMMARY:Ring Ceremony · Pralav & Preetika
+LOCATION:Hotel KC Cross Road\, Sector 10\, Panchkula\, Haryana 134119
+DESCRIPTION:Engagement of Pralav Luthra and Preetika Chhabra.
+URL:https://maps.app.goo.gl/vQKJ3vbK1X61KgNH6
+END:VEVENT
+END:VCALENDAR
