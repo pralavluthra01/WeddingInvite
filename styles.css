@@ -34,9 +34,9 @@
 }
 
 @font-face {
-  font-family: 'Tiro Devanagari Hindi';
-  src: url('assets/tiro-devanagari.woff2') format('woff2');
-  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+25CC, U+A830-A839, U+A8E0-A8FF;
+  font-family: 'Tiro Gurmukhi';
+  src: url('assets/tiro-gurmukhi.woff2') format('woff2');
+  unicode-range: U+0951-0952, U+0964-0965, U+0A01-0A76, U+200C-200D, U+20B9, U+25CC, U+262C, U+A830-A839;
   font-display: swap;
 }
 
@@ -51,7 +51,7 @@
   --script: 'Pinyon Script', 'Snell Roundhand', 'Segoe Script', cursive;
   --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --label: 'Cinzel', Georgia, serif;
-  --deva: 'Tiro Devanagari Hindi', 'Kohinoor Devanagari', 'Noto Serif Devanagari', serif;
+  --guru: 'Tiro Gurmukhi', 'Gurmukhi MN', 'Noto Serif Gurmukhi', serif;
   --sans: 'Geist', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
@@ -102,7 +102,7 @@ button { cursor: pointer; }
   -webkit-text-stroke: .35px currentColor;
 }
 
-.blessing { font: italic 400 3.6cqw/1.5 var(--serif); }
+.blessing { font: 400 3.6cqw/1.5 var(--guru); }
 .hosts { margin-top: 3cqw; color: var(--accent); font: 700 max(12px, 3.4cqw)/1.6 var(--label); letter-spacing: .22em; text-transform: uppercase; text-wrap: balance; }
 
 h2 {
@@ -154,7 +154,7 @@ h2 {
   background: url('assets/angoothi-hero.jpg') center bottom / cover;
   transform-origin: 50% 80%;
 }
-.hero-blessing { color: #9a4a26; font: 500 3.6cqw/1.5 var(--deva); }
+.hero-blessing { color: #9a4a26; font: 400 3.6cqw/1.5 var(--guru); }
 .hero .label { color: #6b4b3c; font-size: max(10.5px, 2.5cqw); }
 .hero h1 {
   margin: 1.5cqw 0 0;
