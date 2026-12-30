@@ -2,175 +2,22 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#f6e6c6">
-  <title>Preetika &amp; Pralav | Engagement Invitation</title>
-  <meta name="description" content="Join Preetika Chhabra and Pralav Luthra for their engagement on Sunday, 24 January 2027 at Hotel KC Cross Road, Panchkula.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Preetika &amp; Pralav | Engagement Invitation">
-  <meta property="og:description" content="Join us on Sunday, 24 January 2027 at 7:30 PM IST, Hotel KC Cross Road, Panchkula.">
-  <meta property="og:url" content="https://pralavluthra01.github.io/preeti-ka-pralav/">
-  <meta property="og:image" content="https://pralavluthra01.github.io/preeti-ka-pralav/og-image.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Preetika &amp; Pralav, the engagement, Sunday 24 January 2027, with an engagement ring beside brass lamps.">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/monogram.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/angoothi-box.jpg" as="image" fetchpriority="high">
-  <link rel="preload" href="assets/angoothi-hero.jpg" as="image">
-  <link rel="preload" href="assets/pinyon-script.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
-  <script src="invite.js" defer></script>
+  <title>Page not found</title>
+  <script>
+    // Only ?v=preetika and ?v=pralav lead to an invite; everything else stays "not found".
+    const v = new URLSearchParams(location.search).get('v');
+    if (v === 'preetika' || v === 'pralav') location.replace(v + '/' + location.hash);
+  </script>
+  <style>
+    body { margin: 0; min-height: 100svh; display: grid; place-content: center; gap: .5rem; text-align: center; background: #f6e6c6; color: #4a2a1c; font: 1.1rem/1.5 Georgia, serif; }
+    h1 { margin: 0; font-weight: 400; font-size: 2rem; }
+    p { margin: 0; color: #7a4f44; }
+  </style>
 </head>
 <body>
-  <div class="paper-bg" aria-hidden="true"></div>
-
-  <div class="invite">
-    <main>
-      <section class="hero" aria-labelledby="names">
-        <div class="hero-copy">
-          <p class="hero-blessing" lang="hi">॥ श्री गणेशाय नमः ॥</p>
-          <p class="label">The engagement of</p>
-          <h1 id="names" tabindex="-1">Preetika <em>&amp;</em> Pralav</h1>
-          <p class="hero-date">
-            <time datetime="2027-01-24T19:30:00+05:30"><span class="dow">Sunday</span><strong>24</strong><span class="mon">January 2027</span></time>
-          </p>
-          <p class="hero-place">7:30 PM IST <span aria-hidden="true">&middot;</span> Hotel KC Cross Road</p>
-          <p class="hero-city">Panchkula, Haryana</p>
-        </div>
-        <a class="scroll-cue" href="#families">Scroll to see more <span aria-hidden="true">&#8964;</span></a>
-      </section>
-
-      <section class="section family" id="families" aria-labelledby="family-heading">
-        <p class="blessing">With the blessings of Lord Ganesha</p>
-        <h2 id="family-heading" class="hosts">The Chhabra &amp; Luthra families</h2>
-        <p class="lede">joyfully invite you to the engagement ceremony of their children, and seek your blessings as they begin a new chapter together.</p>
-        <div class="family-pair">
-          <div>
-            <h3>Preetika Chhabra</h3>
-            <p>Daughter of Mrs. Rajni &amp; Mr. Rajesh Chhabra</p>
-          </div>
-          <span class="family-amp" aria-hidden="true">&amp;</span>
-          <div>
-            <h3>Pralav Luthra</h3>
-            <p>Son of Mrs. Dolly &amp; Mr. Rakesh Kumar Luthra</p>
-          </div>
-        </div>
-        <span class="divider" aria-hidden="true"></span>
-      </section>
-
-      <section class="section date-section" aria-labelledby="date-heading">
-        <p class="label">A little surprise</p>
-        <h2 id="date-heading">Save the date</h2>
-        <span class="divider" aria-hidden="true"></span>
-        <div class="scratch" id="scratch">
-          <div class="date-paper">
-            <time datetime="2027-01-24">
-              <span class="dow">Sunday</span>
-              <strong>24</strong>
-              <span class="mon">January &middot; 2027</span>
-              <span class="when">7:30 PM IST</span>
-            </time>
-          </div>
-          <canvas class="scratch-foil" id="scratch-foil" role="img" aria-label="Scratch to reveal the engagement date" hidden></canvas>
-        </div>
-        <button class="scratch-skip" type="button" id="scratch-skip" hidden>Tap here to reveal instead</button>
-      </section>
-
-      <section class="countdown" id="countdown" aria-labelledby="countdown-heading" hidden>
-        <p class="label">Counting down</p>
-        <h2 id="countdown-heading">Until the ring ceremony</h2>
-        <dl class="countdown-units" id="countdown-units">
-          <div><dt>Days</dt><dd id="days"></dd></div>
-          <div><dt>Hours</dt><dd id="hours"></dd></div>
-          <div><dt>Minutes</dt><dd id="minutes"></dd></div>
-          <div><dt>Seconds</dt><dd id="seconds"></dd></div>
-        </dl>
-        <p class="countdown-ended" id="countdown-ended" hidden>Thank you for celebrating with us.</p>
-        <p class="countdown-date">Sunday, 24 January 2027 &middot; Panchkula, Haryana</p>
-      </section>
-
-      <section class="section celebration" id="celebration" aria-labelledby="celebration-heading">
-        <p class="label">Join us for</p>
-        <h2 id="celebration-heading">The celebrations</h2>
-        <article class="event-card">
-          <time class="label" datetime="2027-01-24T19:30:00+05:30">Sunday &middot; 24th Jan &middot; 7:30 pm</time>
-          <h3>Ring Ceremony</h3>
-          <p class="venue-name">Hotel KC Cross Road</p>
-          <p class="venue-address">Sector 10, Panchkula, Haryana 134119</p>
-          <div class="event-actions">
-            <a class="button" href="https://maps.app.goo.gl/vQKJ3vbK1X61KgNH6" target="_blank" rel="noopener noreferrer">Directions <span aria-hidden="true">&nearr;</span></a>
-            <a class="button button-outline" href="ring-ceremony.ics" download>Save date <span aria-hidden="true">+</span></a>
-          </div>
-        </article>
-        <article class="event-card">
-          <time class="label" datetime="2027-01-24T22:00:00+05:30">Sunday &middot; 24th Jan &middot; 10:00 pm</time>
-          <h3>Dinner</h3>
-          <p class="venue-name">Hotel KC Cross Road</p>
-          <p class="venue-address">Sector 10, Panchkula, Haryana 134119</p>
-          <div class="event-actions">
-            <a class="button" href="https://maps.app.goo.gl/vQKJ3vbK1X61KgNH6" target="_blank" rel="noopener noreferrer">Directions <span aria-hidden="true">&nearr;</span></a>
-            <a class="button button-outline" href="dinner.ics" download>Save date <span aria-hidden="true">+</span></a>
-          </div>
-        </article>
-      </section>
-
-      <section class="section gallery" id="moments" aria-labelledby="gallery-heading">
-        <p class="label">Our moments</p>
-        <h2 id="gallery-heading">Before the big day</h2>
-        <ul class="photo-strip" id="photo-strip" role="list" aria-label="Photos of Preetika and Pralav">
-          <li><a href="photos/art-01.webp"><img src="photos/art-01-thumb.webp" width="480" height="600" alt="Watercolour selfie of the couple with a bouquet of sunflowers" loading="lazy" decoding="async"></a></li>
-          <li><a href="photos/art-02.webp"><img src="photos/art-02-thumb.webp" width="480" height="600" alt="Watercolour portrait of the couple at a café surrounded by greenery" loading="lazy" decoding="async"></a></li>
-          <li><a href="photos/art-03.webp"><img src="photos/art-03-thumb.webp" width="480" height="600" alt="Watercolour portrait of the couple sharing a tender moment, she smiling up at him" loading="lazy" decoding="async"></a></li>
-          <li><a href="photos/art-04.webp"><img src="photos/art-04-thumb.webp" width="480" height="600" alt="Watercolour selfie of the couple smiling at a garden party" loading="lazy" decoding="async"></a></li>
-          <li><a href="photos/art-05.webp"><img src="photos/art-05-thumb.webp" width="480" height="600" alt="Watercolour portrait of the couple standing in a garden with palm trees" loading="lazy" decoding="async"></a></li>
-          <li><a href="photos/art-06.webp"><img src="photos/art-06-thumb.webp" width="480" height="600" alt="Watercolour portrait of the couple outside Rabab, she holding a bouquet of red roses" loading="lazy" decoding="async"></a></li>
-          <li><a href="photos/art-07.webp"><img src="photos/art-07-thumb.webp" width="480" height="600" alt="Watercolour portrait of the couple beside a decorated Christmas tree" loading="lazy" decoding="async"></a></li>
-          <li><a href="photos/art-08.webp"><img src="photos/art-08-thumb.webp" width="480" height="600" alt="Watercolour portrait of the couple beneath a large banyan tree" loading="lazy" decoding="async"></a></li>
-          <li><a href="photos/art-09.webp"><img src="photos/art-09-thumb.webp" width="480" height="600" alt="Watercolour portrait of the couple seated in wicker chairs at Beauty Palace" loading="lazy" decoding="async"></a></li>
-          <li><a href="photos/art-10.webp"><img src="photos/art-10-thumb.webp" width="480" height="600" alt="Watercolour portrait of the couple standing together in a courtyard at night" loading="lazy" decoding="async"></a></li>
-        </ul>
-        <p class="gallery-hint">Swipe or select a photo to see it larger.</p>
-      </section>
-    </main>
-
-    <footer class="closing">
-      <p class="closing-note">We can't wait to celebrate with you</p>
-      <p class="closing-names">Preetika <em>&amp;</em> Pralav</p>
-      <strong>#PreetiKaPralav</strong>
-    </footer>
-  </div>
-
-  <dialog class="cover" id="cover" aria-labelledby="cover-title">
-    <div class="cover-stage">
-      <div class="cover-bg" aria-hidden="true"></div>
-      <div class="cover-copy">
-        <h2 id="cover-title">You're invited</h2>
-        <p class="label">Preetika &amp; Pralav</p>
-      </div>
-      <button class="unseal" type="button" id="unseal" autofocus>
-        <span class="unseal-label"><span aria-hidden="true">&#10022;</span> Tap the seal to open</span>
-      </button>
-    </div>
-  </dialog>
-
-  <audio id="music" src="ramayana-mangal-rang.mp3" preload="none" loop></audio>
-  <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false" aria-label="Play music" hidden>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="music-play" d="M8 5.5v13l11-6.5z"/><path class="music-pause" d="M7 5h3.5v14H7zm6.5 0H17v14h-3.5z"/></svg>
-  </button>
-
-  <dialog class="photo-dialog" id="photo-dialog" aria-labelledby="photo-title">
-    <div class="photo-toolbar">
-      <p id="photo-title">Our moments</p>
-      <form method="dialog"><button type="submit" aria-label="Close photo" autofocus>&times;</button></form>
-    </div>
-    <div id="photo-frame"></div>
-    <div class="photo-toolbar">
-      <button type="button" data-photo-step="-1" aria-label="Previous photo">&larr;</button>
-      <p id="photo-number" aria-live="polite"></p>
-      <button type="button" data-photo-step="1" aria-label="Next photo">&rarr;</button>
-    </div>
-  </dialog>
+  <h1>Page not found</h1>
+  <p>Please check the invitation link you were sent.</p>
 </body>
 </html>
