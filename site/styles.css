@@ -305,6 +305,8 @@ h2 {
 .button-outline { background: transparent; color: var(--button); }
 .button-outline:hover { background: #b5482a1a; color: var(--button); }
 
+.portrait { padding-block: 4cqw 0; }
+.portrait img { display: block; width: 72%; height: auto; margin-inline: auto; -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent); }
 .gallery { padding-inline: 0; }
 .photo-strip {
   display: grid;
